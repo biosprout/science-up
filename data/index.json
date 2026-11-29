@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "contentVersion": "2026-11-22_science_weekly_001",
+  "contentVersion": "2026-11-29_science_weekly_001",
   "levels": ["easy","std","hard"],
   "sets": [
-    {"id":"phys","name":"物理（光・音・力・電気）","file":"phys.json","kind":"quiz","count":151},
-    {"id":"chem","name":"化学（物質・化学変化）","file":"chem.json","kind":"quiz","count":149},
-    {"id":"bio","name":"生物（植物・動物・遺伝）","file":"bio.json","kind":"quiz","count":143},
-    {"id":"earth","name":"地学（大地・天気・天体）","file":"earth.json","kind":"quiz","count":143}
+    {"id":"phys","name":"物理（光・音・力・電気）","file":"phys.json","kind":"quiz","count":156},
+    {"id":"chem","name":"化学（物質・化学変化）","file":"chem.json","kind":"quiz","count":154},
+    {"id":"bio","name":"生物（植物・動物・遺伝）","file":"bio.json","kind":"quiz","count":148},
+    {"id":"earth","name":"地学（大地・天気・天体）","file":"earth.json","kind":"quiz","count":148}
   ],
-  "total": 586
+  "total": 606
 }
