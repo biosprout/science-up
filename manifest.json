@@ -1,7 +1,7 @@
 {
   "name": "SCIENCE UP! 中学理科",
   "short_name": "SCIENCE UP!",
-  "description": "中1から高校受験まで、331問の中学理科クイズ。物理・化学・生物・地学の4分野、全問解説つき。",
+  "description": "中1から高校受験までの中学理科クイズ。物理・化学・生物・地学の4分野、全問解説つき。",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

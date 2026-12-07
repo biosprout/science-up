@@ -642,7 +642,7 @@ function pool(field,lv){return Q.filter(q=>(field==='all'||q.f===field)&&(lv==='
 function weak(){return Q.filter(q=>{const s=state.stats[q.id];return s&&s.w>0&&s.c<=s.w})}
 function rankOf(p){return p>=95?'S':p>=85?'A':p>=70?'B':p>=50?'C':'D'}
 
-const APP_VER='20260902b';
+const APP_VER='20261207a';
 function forceUpdate(){ location.replace(location.origin+location.pathname+'?v='+Date.now()); }
 async function checkUpdate(silent){
   try{
@@ -779,7 +779,7 @@ function renderHelp(){
   screen.innerHTML=`
     <button class="back" onclick="renderHome()">‹ もどる</button>
     <div class="label" style="font-size:15px;margin-bottom:10px">❓ 使い方ガイド</div>
-    <p class="help" style="margin-bottom:14px">物理・化学・生物・地学の4分野を398問。ぜんぶ解説つきです。無料で、広告もアカウント登録もありません。</p>
+    <p class="help" style="margin-bottom:14px">物理・化学・生物・地学の4分野を${Q.length.toLocaleString()}問。ぜんぶ解説つきです。無料で、広告もアカウント登録もありません。</p>
 
     ${sec('1. 迷ったら「今日の10問」',
       '<p>ホームのいちばん上にある <b>今日の10問</b> を押すだけで、その日のぶんが始まります。何をやるか選ばなくていいので、まずはここからどうぞ。</p>'+
